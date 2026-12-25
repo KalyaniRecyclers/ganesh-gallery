@@ -63,7 +63,7 @@
    ],
    "medium": "Test",
    "price": 1000,
-   "sale": null,
+   "sale": 750,
    "sold": false,
    "desc": "",
    "px": [
