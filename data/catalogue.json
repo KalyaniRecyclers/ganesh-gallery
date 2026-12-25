@@ -1,0 +1,1538 @@
+{
+ "series": [
+  {
+   "id": "petrichor",
+   "name": "Petrichor",
+   "note": "The smell of rain on dry earth.",
+   "bg": "#1238c9"
+  },
+  {
+   "id": "hampi",
+   "name": "Hampi",
+   "note": "Stone, sun and silence.",
+   "bg": "#f0a014"
+  },
+  {
+   "id": "lord-buddha",
+   "name": "Lord Buddha",
+   "note": "",
+   "bg": "#a81c12"
+  },
+  {
+   "id": "life-leaf",
+   "name": "Life Leaf",
+   "note": "",
+   "bg": "#7fae1b"
+  },
+  {
+   "id": "lord-mahaveer",
+   "name": "Lord Mahaveer",
+   "note": "",
+   "bg": "#f2662b"
+  },
+  {
+   "id": "untitled",
+   "name": "Untitled",
+   "note": "",
+   "bg": "#0fb5ae"
+  }
+ ],
+ "media": {
+  "01": {
+   "url": "https://kalyanirecyclers.in/gd-media-01/",
+   "bytes": 16908952
+  }
+ },
+ "works": [
+  {
+   "id": "petrichor",
+   "title": "Petrichor",
+   "series": "petrichor",
+   "media": "01",
+   "medium": "Acrylic on canvas",
+   "price": 120000,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    931,
+    710
+   ],
+   "widths": [
+    480,
+    931
+   ],
+   "colors": [
+    "#f27274",
+    "#528fcc",
+    "#335ca4",
+    "#a52f4c",
+    "#192a76"
+   ],
+   "size": [
+    48.0,
+    36.0
+   ]
+  },
+  {
+   "id": "petrichor-2",
+   "title": "Petrichor",
+   "series": "petrichor",
+   "media": "01",
+   "medium": "Acrylic on canvas",
+   "price": 50000,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    672,
+    545
+   ],
+   "widths": [
+    480,
+    672
+   ],
+   "colors": [
+    "#db3220",
+    "#81dfe7",
+    "#47a351",
+    "#c54f3a",
+    "#64b868"
+   ],
+   "size": [
+    30.0,
+    24.0
+   ]
+  },
+  {
+   "id": "petrichor-3",
+   "title": "Petrichor",
+   "series": "petrichor",
+   "media": "01",
+   "medium": "Acrylic on canvas",
+   "price": 50000,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    986,
+    775
+   ],
+   "widths": [
+    480,
+    960,
+    986
+   ],
+   "colors": [
+    "#11b7d5",
+    "#42cee9",
+    "#0b71aa",
+    "#3fa3ac",
+    "#09314d"
+   ],
+   "size": [
+    30.0,
+    24.0
+   ]
+  },
+  {
+   "id": "petrichor-85",
+   "title": "Petrichor 85",
+   "series": "petrichor",
+   "media": "01",
+   "medium": "Acrylic on canvas",
+   "price": 180000,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    1000,
+    487
+   ],
+   "widths": [
+    480,
+    960,
+    1000
+   ],
+   "colors": [
+    "#c3b042",
+    "#1c7899",
+    "#c7373e",
+    "#53c6a5",
+    "#89e0ce"
+   ],
+   "size": [
+    72.0,
+    36.0
+   ]
+  },
+  {
+   "id": "petrichor-103",
+   "title": "Petrichor 103",
+   "series": "petrichor",
+   "media": "01",
+   "medium": "Acrylic on canvas",
+   "price": 180000,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    1600,
+    795
+   ],
+   "widths": [
+    480,
+    960,
+    1600
+   ],
+   "colors": [
+    "#d2b81d",
+    "#d4713e",
+    "#a9d45b",
+    "#d4d245",
+    "#69ceb3"
+   ],
+   "size": [
+    72.0,
+    36.0
+   ]
+  },
+  {
+   "id": "petrichor-series-21",
+   "title": "Petrichor Series 21",
+   "series": "petrichor",
+   "media": "01",
+   "medium": "Acrylic on canvas",
+   "price": null,
+   "sale": null,
+   "sold": true,
+   "desc": "",
+   "px": [
+    1600,
+    1181
+   ],
+   "widths": [
+    480,
+    960,
+    1600
+   ],
+   "colors": [
+    "#d14b33",
+    "#d85f58",
+    "#a287b8",
+    "#722e32",
+    "#c1858a"
+   ],
+   "size": [
+    12.0,
+    9.0
+   ]
+  },
+  {
+   "id": "petrichor-series-20",
+   "title": "Petrichor Series 20",
+   "series": "petrichor",
+   "media": "01",
+   "medium": "Acrylic on canvas",
+   "price": null,
+   "sale": null,
+   "sold": true,
+   "desc": "",
+   "px": [
+    1600,
+    1181
+   ],
+   "widths": [
+    480,
+    960,
+    1600
+   ],
+   "colors": [
+    "#c22c21",
+    "#be5250",
+    "#cc786f",
+    "#e1aea3",
+    "#7c82af"
+   ],
+   "size": [
+    12.0,
+    9.0
+   ]
+  },
+  {
+   "id": "petrichor-series",
+   "title": "Petrichor Series",
+   "series": "petrichor",
+   "media": "01",
+   "medium": "Acrylic on canvas",
+   "price": 160000,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    672,
+    638
+   ],
+   "widths": [
+    480,
+    672
+   ],
+   "colors": [
+    "#20a6b6",
+    "#1a58aa",
+    "#3ec2c7",
+    "#80cae7",
+    "#193591"
+   ],
+   "size": [
+    48.0,
+    48.0
+   ]
+  },
+  {
+   "id": "hampi-01",
+   "title": "Hampi 01",
+   "series": "hampi",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    3022,
+    2244
+   ],
+   "widths": [
+    480,
+    960,
+    2000
+   ],
+   "colors": [
+    "#92551f",
+    "#aa7c31",
+    "#b19969",
+    "#563925",
+    "#ccc8b8"
+   ],
+   "size": null
+  },
+  {
+   "id": "hampi-02",
+   "title": "Hampi 02",
+   "series": "hampi",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    2024,
+    1552
+   ],
+   "widths": [
+    480,
+    960,
+    2000
+   ],
+   "colors": [
+    "#eccc5f",
+    "#d6ac3d",
+    "#a36d33",
+    "#f8e487",
+    "#7e5026"
+   ],
+   "size": null
+  },
+  {
+   "id": "hampi-03",
+   "title": "Hampi 03",
+   "series": "hampi",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    1630,
+    1217
+   ],
+   "widths": [
+    480,
+    960,
+    1630
+   ],
+   "colors": [
+    "#ab8c39",
+    "#c1a853",
+    "#7b5b29",
+    "#513924",
+    "#cdca9f"
+   ],
+   "size": null
+  },
+  {
+   "id": "hampi-04",
+   "title": "Hampi 04",
+   "series": "hampi",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    2308,
+    1746
+   ],
+   "widths": [
+    480,
+    960,
+    2000
+   ],
+   "colors": [
+    "#af6741",
+    "#c19364",
+    "#75523b",
+    "#4e3626"
+   ],
+   "size": null
+  },
+  {
+   "id": "hampi-05",
+   "title": "Hampi 05",
+   "series": "hampi",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    2024,
+    1552
+   ],
+   "widths": [
+    480,
+    960,
+    2000
+   ],
+   "colors": [
+    "#eccc5f",
+    "#d6ac3d",
+    "#a36d33",
+    "#f8e487",
+    "#7e5026"
+   ],
+   "size": null
+  },
+  {
+   "id": "hampi-06",
+   "title": "Hampi 06",
+   "series": "hampi",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    538,
+    394
+   ],
+   "widths": [
+    480,
+    538
+   ],
+   "colors": [
+    "#87542c",
+    "#9b7850",
+    "#a8927e",
+    "#5b4431",
+    "#bfc0c9"
+   ],
+   "size": null
+  },
+  {
+   "id": "hampi-07",
+   "title": "Hampi 07",
+   "series": "hampi",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    1856,
+    2460
+   ],
+   "widths": [
+    480,
+    960,
+    1856
+   ],
+   "colors": [
+    "#953221",
+    "#995e2a",
+    "#be9c56",
+    "#5e2e1a",
+    "#6f5133"
+   ],
+   "size": null
+  },
+  {
+   "id": "hampi-08",
+   "title": "Hampi 08",
+   "series": "hampi",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    1804,
+    2412
+   ],
+   "widths": [
+    480,
+    960,
+    1804
+   ],
+   "colors": [
+    "#bc9c3e",
+    "#9f6b25",
+    "#7e471e",
+    "#c3b882",
+    "#4d3327"
+   ],
+   "size": null
+  },
+  {
+   "id": "hampi-09",
+   "title": "Hampi 09",
+   "series": "hampi",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    545,
+    706
+   ],
+   "widths": [
+    480,
+    545
+   ],
+   "colors": [
+    "#ca9e38",
+    "#dcbf60",
+    "#9c7e34",
+    "#f8e884",
+    "#685739"
+   ],
+   "size": null
+  },
+  {
+   "id": "hampi-10",
+   "title": "Hampi 10",
+   "series": "hampi",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    1076,
+    2840
+   ],
+   "widths": [
+    480,
+    960,
+    1076
+   ],
+   "colors": [
+    "#b09446",
+    "#89160c",
+    "#293e85",
+    "#75492a",
+    "#c4be91"
+   ],
+   "size": null
+  },
+  {
+   "id": "hampi-11",
+   "title": "Hampi 11",
+   "series": "hampi",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    1000,
+    2584
+   ],
+   "widths": [
+    480,
+    960,
+    1000
+   ],
+   "colors": [
+    "#2947a5",
+    "#942019",
+    "#a6693a",
+    "#caae63",
+    "#714331"
+   ],
+   "size": null
+  },
+  {
+   "id": "hampi-12",
+   "title": "Hampi 12",
+   "series": "hampi",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    988,
+    2696
+   ],
+   "widths": [
+    480,
+    960,
+    988
+   ],
+   "colors": [
+    "#971912",
+    "#a46b30",
+    "#b29454",
+    "#546f87",
+    "#bbb58d"
+   ],
+   "size": null
+  },
+  {
+   "id": "hampi-13",
+   "title": "Hampi 13",
+   "series": "hampi",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    1028,
+    2664
+   ],
+   "widths": [
+    480,
+    960,
+    1028
+   ],
+   "colors": [
+    "#ac250d",
+    "#bc8b36",
+    "#96572e",
+    "#b79b5d",
+    "#31476c"
+   ],
+   "size": null
+  },
+  {
+   "id": "hampi-14",
+   "title": "Hampi 14",
+   "series": "hampi",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    1060,
+    2816
+   ],
+   "widths": [
+    480,
+    960,
+    1060
+   ],
+   "colors": [
+    "#caa82e",
+    "#8a190b",
+    "#8d5223",
+    "#ab883b",
+    "#c9bd75"
+   ],
+   "size": null
+  },
+  {
+   "id": "hampi-15",
+   "title": "Hampi 15",
+   "series": "hampi",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    570,
+    2410
+   ],
+   "widths": [
+    480,
+    570
+   ],
+   "colors": [
+    "#78a9d4",
+    "#658eaf",
+    "#755231",
+    "#b1d6eb",
+    "#d6eeef"
+   ],
+   "size": null
+  },
+  {
+   "id": "hampi-16",
+   "title": "Hampi 16",
+   "series": "hampi",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    387,
+    1650
+   ],
+   "widths": [
+    387
+   ],
+   "colors": [
+    "#c3b84d",
+    "#ccc97d",
+    "#9a7b62",
+    "#826145",
+    "#4b402c"
+   ],
+   "size": null
+  },
+  {
+   "id": "hampi-17",
+   "title": "Hampi 17",
+   "series": "hampi",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    402,
+    1629
+   ],
+   "widths": [
+    402
+   ],
+   "colors": [
+    "#a973a2",
+    "#c0a5b2",
+    "#433d2a",
+    "#846a77"
+   ],
+   "size": null
+  },
+  {
+   "id": "lord-buddha-01",
+   "title": "Lord Buddha 01",
+   "series": "lord-buddha",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    386,
+    281
+   ],
+   "widths": [
+    386
+   ],
+   "colors": [
+    "#e8c669",
+    "#901902",
+    "#a9641f",
+    "#c4a96a",
+    "#d8cfa3"
+   ],
+   "size": null
+  },
+  {
+   "id": "lord-buddha-02",
+   "title": "Lord Buddha 02",
+   "series": "lord-buddha",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    552,
+    409
+   ],
+   "widths": [
+    480,
+    552
+   ],
+   "colors": [
+    "#a78c43",
+    "#b3ad78",
+    "#7c5f2e",
+    "#b9c4bf"
+   ],
+   "size": null
+  },
+  {
+   "id": "lord-buddha-03",
+   "title": "Lord Buddha 03",
+   "series": "lord-buddha",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    560,
+    425
+   ],
+   "widths": [
+    480,
+    560
+   ],
+   "colors": [
+    "#d4ac5c",
+    "#b47a45",
+    "#9e2522",
+    "#f2e08a",
+    "#72413a"
+   ],
+   "size": null
+  },
+  {
+   "id": "lord-buddha-04",
+   "title": "Lord Buddha 04",
+   "series": "lord-buddha",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    419,
+    304
+   ],
+   "widths": [
+    419
+   ],
+   "colors": [
+    "#ddc780",
+    "#c3a464",
+    "#a5854d",
+    "#ddd3af"
+   ],
+   "size": null
+  },
+  {
+   "id": "lord-buddha-05",
+   "title": "Lord Buddha 05",
+   "series": "lord-buddha",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    470,
+    342
+   ],
+   "widths": [
+    470
+   ],
+   "colors": [
+    "#c1810e",
+    "#8a2d02",
+    "#a65e0d",
+    "#caaf54",
+    "#cec188"
+   ],
+   "size": null
+  },
+  {
+   "id": "lord-buddha-06",
+   "title": "Lord Buddha 06",
+   "series": "lord-buddha",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    446,
+    606
+   ],
+   "widths": [
+    446
+   ],
+   "colors": [
+    "#bc7203",
+    "#9e4f03",
+    "#b28d2e",
+    "#baaa67",
+    "#c7c396"
+   ],
+   "size": null
+  },
+  {
+   "id": "lord-buddha-07",
+   "title": "Lord Buddha 07",
+   "series": "lord-buddha",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    544,
+    659
+   ],
+   "widths": [
+    480,
+    544
+   ],
+   "colors": [
+    "#a06022",
+    "#842e0e",
+    "#bc894b",
+    "#cba36d",
+    "#d7c6a4"
+   ],
+   "size": null
+  },
+  {
+   "id": "lord-buddha-08",
+   "title": "Lord Buddha 08",
+   "series": "lord-buddha",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    446,
+    607
+   ],
+   "widths": [
+    446
+   ],
+   "colors": [
+    "#669089",
+    "#93926b",
+    "#aeb391",
+    "#cbcebb",
+    "#536560"
+   ],
+   "size": null
+  },
+  {
+   "id": "lord-buddha-09",
+   "title": "Lord Buddha 09",
+   "series": "lord-buddha",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    500,
+    1256
+   ],
+   "widths": [
+    480,
+    500
+   ],
+   "colors": [
+    "#b86418",
+    "#8b1606",
+    "#a43f0f",
+    "#aea36e",
+    "#623312"
+   ],
+   "size": null
+  },
+  {
+   "id": "lord-buddha-11",
+   "title": "Lord Buddha 11",
+   "series": "lord-buddha",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    980,
+    433
+   ],
+   "widths": [
+    480,
+    960,
+    980
+   ],
+   "colors": [
+    "#c9992e",
+    "#d5b74a",
+    "#a04b1c",
+    "#7f2816",
+    "#d5c484"
+   ],
+   "size": null
+  },
+  {
+   "id": "lord-buddha-12",
+   "title": "Lord Buddha 12",
+   "series": "lord-buddha",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    500,
+    500
+   ],
+   "widths": [
+    480,
+    500
+   ],
+   "colors": [
+    "#d17308",
+    "#af350d",
+    "#d2a32f",
+    "#6b1d10"
+   ],
+   "size": null
+  },
+  {
+   "id": "lord-buddha-13",
+   "title": "Lord Buddha 13",
+   "series": "lord-buddha",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    562,
+    421
+   ],
+   "widths": [
+    480,
+    562
+   ],
+   "colors": [
+    "#caae4e",
+    "#8e6a3a",
+    "#d4c89f",
+    "#594a3f",
+    "#dfdbca"
+   ],
+   "size": null
+  },
+  {
+   "id": "lord-mahaveer-01",
+   "title": "Lord Mahaveer 01",
+   "series": "lord-mahaveer",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    960,
+    700
+   ],
+   "widths": [
+    480,
+    960
+   ],
+   "colors": [
+    "#a15e21",
+    "#b09142",
+    "#762c12",
+    "#b7a973",
+    "#695332"
+   ],
+   "size": null
+  },
+  {
+   "id": "lord-mahaveer-02",
+   "title": "Lord Mahaveer 02",
+   "series": "lord-mahaveer",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    953,
+    614
+   ],
+   "widths": [
+    480,
+    953
+   ],
+   "colors": [
+    "#989faa",
+    "#7e8490",
+    "#b8bcc1",
+    "#574e48",
+    "#f3f3f2"
+   ],
+   "size": null
+  },
+  {
+   "id": "life-leaf-01",
+   "title": "Life Leaf 01",
+   "series": "life-leaf",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    554,
+    417
+   ],
+   "widths": [
+    480,
+    554
+   ],
+   "colors": [
+    "#c3830e",
+    "#994b0b",
+    "#6f3e0f",
+    "#a48c51",
+    "#c1b282"
+   ],
+   "size": null
+  },
+  {
+   "id": "life-leaf-02",
+   "title": "Life Leaf 02",
+   "series": "life-leaf",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    536,
+    538
+   ],
+   "widths": [
+    480,
+    536
+   ],
+   "colors": [
+    "#fcce1f",
+    "#d98917",
+    "#aa6415",
+    "#943f0f",
+    "#e7c565"
+   ],
+   "size": null
+  },
+  {
+   "id": "life-leaf-03",
+   "title": "Life Leaf 03",
+   "series": "life-leaf",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    536,
+    538
+   ],
+   "widths": [
+    480,
+    536
+   ],
+   "colors": [
+    "#fcce1f",
+    "#d98917",
+    "#aa6415",
+    "#943f0f",
+    "#e7c565"
+   ],
+   "size": null
+  },
+  {
+   "id": "untitled-01",
+   "title": "Untitled 01",
+   "series": "untitled",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    539,
+    720
+   ],
+   "widths": [
+    480,
+    539
+   ],
+   "colors": [
+    "#3d424c",
+    "#1c222c",
+    "#878c94",
+    "#5c616a",
+    "#eef1f8"
+   ],
+   "size": null
+  },
+  {
+   "id": "untitled-02",
+   "title": "Untitled 02",
+   "series": "untitled",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    530,
+    720
+   ],
+   "widths": [
+    480,
+    530
+   ],
+   "colors": [
+    "#f2f5fb",
+    "#8d8e95",
+    "#69686f",
+    "#aeafb6",
+    "#4d4c52"
+   ],
+   "size": null
+  },
+  {
+   "id": "untitled-03",
+   "title": "Untitled 03",
+   "series": "untitled",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    518,
+    720
+   ],
+   "widths": [
+    480,
+    518
+   ],
+   "colors": [
+    "#f7eedf",
+    "#d9d0c2",
+    "#9d9890",
+    "#b7b1a7",
+    "#6c6a67"
+   ],
+   "size": null
+  },
+  {
+   "id": "untitled-04",
+   "title": "Untitled 04",
+   "series": "untitled",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    2670,
+    3600
+   ],
+   "widths": [
+    480,
+    960,
+    2000
+   ],
+   "colors": [
+    "#eceff5",
+    "#c9ccd3",
+    "#afb1b8",
+    "#96989f",
+    "#5e5f65"
+   ],
+   "size": null
+  },
+  {
+   "id": "untitled-05",
+   "title": "Untitled 05",
+   "series": "untitled",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    537,
+    720
+   ],
+   "widths": [
+    480,
+    537
+   ],
+   "colors": [
+    "#d6daea",
+    "#b7b9c2",
+    "#7d7d84",
+    "#4c4c53",
+    "#999aa2"
+   ],
+   "size": null
+  },
+  {
+   "id": "untitled-06",
+   "title": "Untitled 06",
+   "series": "untitled",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    499,
+    720
+   ],
+   "widths": [
+    480,
+    499
+   ],
+   "colors": [
+    "#494a4e",
+    "#1c1b1f",
+    "#717174",
+    "#979799",
+    "#fbfbfb"
+   ],
+   "size": null
+  },
+  {
+   "id": "untitled-07",
+   "title": "Untitled 07",
+   "series": "untitled",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    541,
+    720
+   ],
+   "widths": [
+    480,
+    541
+   ],
+   "colors": [
+    "#e8edf4",
+    "#b9bdc2",
+    "#717377",
+    "#9b9ea2",
+    "#56585b"
+   ],
+   "size": null
+  },
+  {
+   "id": "untitled-08",
+   "title": "Untitled 08",
+   "series": "untitled",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    4392,
+    6336
+   ],
+   "widths": [
+    480,
+    960,
+    2000
+   ],
+   "colors": [
+    "#3e3c40",
+    "#706d71",
+    "#f4f4f2",
+    "#242225",
+    "#d6d5d4"
+   ],
+   "size": null
+  },
+  {
+   "id": "untitled-09",
+   "title": "Untitled 09",
+   "series": "untitled",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    536,
+    720
+   ],
+   "widths": [
+    480,
+    536
+   ],
+   "colors": [
+    "#f5e5c3",
+    "#bdb49c",
+    "#868275",
+    "#565450",
+    "#313031"
+   ],
+   "size": null
+  },
+  {
+   "id": "untitled-10",
+   "title": "Untitled 10",
+   "series": "untitled",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    534,
+    720
+   ],
+   "widths": [
+    480,
+    534
+   ],
+   "colors": [
+    "#9398a1",
+    "#bdc2ca",
+    "#f4f7fb",
+    "#616268",
+    "#221f20"
+   ],
+   "size": null
+  },
+  {
+   "id": "untitled-11",
+   "title": "Untitled 11",
+   "series": "untitled",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    527,
+    720
+   ],
+   "widths": [
+    480,
+    527
+   ],
+   "colors": [
+    "#f2f5fc",
+    "#a7a9b0",
+    "#7b7c83",
+    "#c0c3ca",
+    "#56565b"
+   ],
+   "size": null
+  },
+  {
+   "id": "untitled-12",
+   "title": "Untitled 12",
+   "series": "untitled",
+   "media": "01",
+   "medium": "",
+   "price": null,
+   "sale": null,
+   "sold": false,
+   "desc": "",
+   "px": [
+    531,
+    720
+   ],
+   "widths": [
+    480,
+    531
+   ],
+   "colors": [
+    "#f4f6fc",
+    "#878790",
+    "#c0c2ca",
+    "#a3a4ad",
+    "#6b6b73"
+   ],
+   "size": null
+  }
+ ]
+}
