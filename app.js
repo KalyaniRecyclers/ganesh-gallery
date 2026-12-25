@@ -1,4 +1,4 @@
-import { blob, drips, fluidEdge, isStill, paintedCanvas, seeded, setStill, splash, weave } from "./paint.js";
+import { blob, fluidEdge, isStill, paintedCanvas, seeded, setStill, splash, weave } from "./paint.js";
 
 // The Google Apps Script web app address (see gas/Code.gs). Enquiries need this.
 const ENQUIRY_URL = "https://script.google.com/macros/s/AKfycbziBD2M_UZulQQpFG0C4A58gZlSjcI8hJTFaGUBZ1LmyNQeA_2qYPn1rzWXfjYYGqkx/exec";
@@ -58,10 +58,6 @@ const rooms = new IntersectionObserver(es => es.forEach(e => {
 }), { rootMargin: "-45% 0px -54% 0px" });
 const eye = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && e.target.classList.add("seen")), { threshold: .02 });
 
-document.querySelectorAll(".pour").forEach(p => {
-  const r = seeded("petrichor");
-  p.append(drips("#2fd0d6", r, { base: 74, max: 120 }), drips("#ff5a4e", r, { base: 66, max: 95 }), drips("#ffc928", r, { base: 60, max: 70 }), drips(NIGHT, r, { base: 56, max: 34 }));
-});
 document.querySelectorAll("[data-still]").forEach(b => {
   const label = () => b.textContent = isStill() ? "Start the moving paint" : "Stop the moving paint";
   b.addEventListener("click", () => { setStill(!isStill()); document.documentElement.classList.toggle("still", isStill()); pot.refresh(); flow.refresh(); label(); });
@@ -275,7 +271,6 @@ try {
     }));
   }
   if ($("#rooms")) {
-    $("#gallery").append(drips(NIGHT, seeded("bar"), { base: 2, min: 2, max: 40 }));
     chips(); draw();
     $("#q").addEventListener("input", e => { query = e.target.value; draw(); });
     const go = () => { route(); if (location.hash.startsWith("#room-")) document.getElementById(location.hash.slice(1))?.scrollIntoView({ behavior: "instant" }); };

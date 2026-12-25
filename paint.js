@@ -1,4 +1,4 @@
-// Wet paint: splashes, drips, and the blob that follows you about.
+// Wet paint: splashes, and the blob that follows you about.
 const NS = "http://www.w3.org/2000/svg";
 const svg = (tag, attrs, ...kids) => { const n = document.createElementNS(NS, tag); for (const k in attrs) n.setAttribute(k, attrs[k]); n.append(...kids); return n; };
 
@@ -24,16 +24,6 @@ export function splash(color, rnd) {
   const drops = extra.flatMap(([a, r]) => [1, 2].map(k => svg("circle", {
     cx: 100 + Math.cos(a + (rnd() - .5) * .3) * (r + k * 9 + rnd() * 8), cy: 100 + Math.sin(a + (rnd() - .5) * .3) * (r + k * 9 + rnd() * 8), r: (1.5 + rnd() * 4.5) / k })));
   return svg("svg", { viewBox: "0 0 200 200", class: "splash", fill: color, "aria-hidden": "true" }, svg("path", { d: smooth(pts) }), ...drops);
-}
-
-export function drips(color, rnd, { base = 30, min = 10, max = 150, wide = 1440 } = {}) {
-  let x = -20, d = `M-20 -5V${base}`;
-  while (x < wide) {
-    const gap = 12 + rnd() * 60, w = 12 + rnd() * 30, f = 9 + rnd() * 9, len = min + rnd() ** 2.2 * (max - min), y = base;
-    x += gap; d += `H${x.toFixed(1)}q${f} 0 ${f} ${f}v${len.toFixed(1)}a${w / 2} ${w / 2} 0 0 0 ${w} 0V${y + f}q0 ${-f} ${f} ${-f}`;
-    x += 2 * f + w;
-  }
-  return svg("svg", { viewBox: `0 0 ${wide} ${base + max + 40}`, preserveAspectRatio: "xMinYMin slice", class: "drips", fill: color, "aria-hidden": "true" }, svg("path", { d: d + "V-5Z" }));
 }
 
 /* ---------- the background: slow wet paint on woven canvas ---------- */
