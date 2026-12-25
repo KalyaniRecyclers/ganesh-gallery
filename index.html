@@ -4,42 +4,46 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ganesh Doddamani | Paintings</title>
-<meta name="description" content="Paintings by Ganesh Doddamani: Petrichor, Hampi, Lord Buddha and more. See any sized work framed on your own wall in AR.">
+<meta name="description" content="Paintings by Ganesh Doddamani. See sized works framed on your own wall with your phone.">
 <meta property="og:title" content="Ganesh Doddamani | Paintings">
-<meta property="og:description" content="Walk through rooms of colour: Petrichor, Hampi, Lord Buddha and more.">
+<meta property="og:description" content="Paintings by Ganesh Doddamani. See sized works framed on your own wall with your phone.">
 <meta property="og:image" content="https://kalyanirecyclers.in/gd-media-01/w/petrichor-103/960.webp">
-<meta name="theme-color" content="#1238c9">
+<meta name="theme-color" content="#120c1c">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/anek.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/shrikhand.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <script src="app.js" type="module"></script>
 </head>
-<body>
-<a class="skip" href="#gallery">Skip to the paintings</a>
-
-<header class="hero" id="top" data-bg="#1238c9">
+<body class="home">
+<a class="skip" href="#main">Skip to content</a>
+<header class="hero" data-bg="#1238c9">
   <div class="pour" aria-hidden="true"></div>
   <nav class="topnav" aria-label="Main">
-    <a href="#gallery">Paintings</a><a href="about.html">About</a><button type="button" data-contact>Contact</button>
+    <a href="./" aria-current="page">Home</a><a href="gallery.html">Gallery</a><a href="about.html">About us</a><a href="contact.html">Contact</a>
   </nav>
   <h1><span>Ganesh</span> <span>Doddamani</span></h1>
-  <a class="hero-art" id="hero-art" href="#gallery" data-look></a>
-  <p class="hero-line">Colour, compressed into landscape.</p>
+  <div class="opening">
+    <div class="paper">
+      <p class="lead">He compresses the rich colour and form of his environment into complex landscape paintings, with a deep sense of place.</p>
+      <p><a class="btn" href="gallery.html" data-look>See the gallery</a></p>
+    </div>
+    <a class="hero-art" id="hero-art" href="gallery.html" data-look></a>
+  </div>
 </header>
-
-<div class="bar" id="gallery">
-  <div class="chips" id="chips" role="group" aria-label="Choose a series"></div>
-  <label class="search"><span class="vh">Search paintings</span><input id="q" type="search" placeholder="Search" autocomplete="off"></label>
-</div>
-
-<main id="rooms"><p class="loading">Hanging the paintings…</p></main>
-<noscript><p class="loading">Please turn on JavaScript to see the paintings.</p></noscript>
-
+<main id="main">
+  <section class="room" data-bg="#1238c9"><header><h2>Series</h2></header><ul class="doors" id="doors"></ul></section>
+  <section class="room" data-bg="#a81c12"><header><h2>Latest</h2></header><ul class="wall" id="latest"></ul>
+    <p class="more"><a class="btn" href="gallery.html">See all paintings</a></p></section>
+  <section class="room" data-bg="#f0a014"><div class="paper wide">
+    <h2>See it on your own wall</h2>
+    <p>Open a painting on your phone and tap “See how it looks”. Point the camera at a wall and the painting appears there, framed and at its real size. It works for every painting that lists its size.</p>
+    <p><a class="btn" href="gallery.html">Choose a painting</a> <a class="btn line" href="contact.html">Ask a question</a></p>
+  </div></section>
+</main>
 <footer>
   <p>© Ganesh Doddamani. All artworks and images are the property of the artist.</p>
-  <p><a href="about.html">About the artist</a></p>
-  <p><button type="button" class="btn line" data-still>Stop the moving paint</button></p>
+  <p><button type="button" class="btn" data-still>Stop the moving paint</button></p>
 </footer>
 </body>
 </html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gallery | Ganesh Doddamani</title>
+<meta name="description" content="All paintings by Ganesh Doddamani: Petrichor, Hampi, Lord Buddha and more.">
+<meta property="og:title" content="Gallery | Ganesh Doddamani">
+<meta property="og:description" content="All paintings by Ganesh Doddamani: Petrichor, Hampi, Lord Buddha and more.">
+<meta property="og:image" content="https://kalyanirecyclers.in/gd-media-01/w/petrichor-103/960.webp">
+<meta name="theme-color" content="#120c1c">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/anek.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/shrikhand.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" type="module"></script>
+</head>
+<body class="gallery">
+<a class="skip" href="#rooms">Skip to the paintings</a>
+<header class="masthead">
+  <nav class="topnav" aria-label="Main">
+    <a href="./">Home</a><a href="gallery.html" aria-current="page">Gallery</a><a href="about.html">About us</a><a href="contact.html">Contact</a>
+  </nav>
+</header>
+<h1 class="vh">Gallery</h1>
+<div class="bar" id="gallery">
+  <div class="chips" id="chips" role="group" aria-label="Choose a series"></div>
+  <label class="search"><span class="vh">Search paintings</span><input id="q" type="search" placeholder="Search" autocomplete="off"></label>
+</div>
+<main id="rooms"><p class="loading">Hanging the paintings…</p></main>
+<noscript><p class="loading">Please turn on JavaScript to see the paintings.</p></noscript>
+<footer>
+  <p>© Ganesh Doddamani. All artworks and images are the property of the artist.</p>
+  <p><button type="button" class="btn" data-still>Stop the moving paint</button></p>
+</footer>
+</body>
+</html>

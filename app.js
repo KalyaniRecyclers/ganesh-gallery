@@ -60,7 +60,7 @@ const eye = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && e
 
 document.querySelectorAll(".pour").forEach(p => {
   const r = seeded("petrichor");
-  p.append(drips("#2fd0d6", r, { base: 74, max: 260 }), drips("#ff5a4e", r, { base: 66, max: 190 }), drips("#ffc928", r, { base: 60, max: 130 }), drips(NIGHT, r, { base: 56, max: 46 }));
+  p.append(drips("#2fd0d6", r, { base: 74, max: 120 }), drips("#ff5a4e", r, { base: 66, max: 95 }), drips("#ffc928", r, { base: 60, max: 70 }), drips(NIGHT, r, { base: 56, max: 34 }));
 });
 document.querySelectorAll("[data-still]").forEach(b => {
   const label = () => b.textContent = isStill() ? "Start the moving paint" : "Stop the moving paint";
@@ -83,8 +83,9 @@ const num = n => String(+n.toFixed(1));
 const sizeText = w => w.size ? `${num(w.size[0])} × ${num(w.size[1])} in (${Math.round(w.size[0] * 2.54)} × ${Math.round(w.size[1] * 2.54)} cm), width × height` : "";
 
 /* ---------- gallery ---------- */
+const GALLERY = $("#rooms") ? "" : "gallery.html";   // painting links from other pages lead to the gallery
 const hang = w => el("li", { vars: { "--r": (w.px[0] / w.px[1]).toFixed(4) } },
-  el("a", { class: "hang", href: `#work/${w.id}`, onpointerenter: () => wear(w.colors) },
+  el("a", { class: "hang", href: `${GALLERY}#work/${w.id}`, onpointerenter: () => wear(w.colors) },
     el("span", { class: "pic", vars: { "--c": w.colors[0] } }, img(w, "(max-width: 820px) 92vw, 34rem"),
       w.sold ? el("span", { class: "badge sold" }, "Sold") : onSale(w) ? el("span", { class: "badge" }, "On sale") : null),
     el("span", { class: "cap" }, el("span", {}, w.title), el("span", {}, w.sold ? "" : status(w)))));
@@ -146,7 +147,7 @@ function showWork(id) {
   label();
   const kids = [close(),
     el("div", { class: "stage" }, img(w, "(max-width: 820px) 94vw, 70vw", false)),
-    el("div", { class: "facts" },
+    el("div", { class: "facts paper" },
       el("h2", { id: "work-title" }, w.title),
       el("p", { class: "price" }, w.sold ? "Sold" : onSale(w) ? [money(w.sale), el("del", { "aria-label": `was ${money(w.price)}` }, money(w.price))] : w.price ? money(w.price) : "Price on request"),
       el("p", {}, w.medium, w.medium && w.size ? el("br") : null, sizeText(w)),
@@ -169,7 +170,7 @@ function showWork(id) {
   workDialog.scrollTop = 0;
   document.title = `${w.title} | Ganesh Doddamani`;
   if (fresh) open(workDialog, () => {
-    workDialog = null; document.body.prepend(easel); if (here) { const c = here.paints || POTS; wear(c); backdrop(here.dataset.bg, c); } document.title = "Ganesh Doddamani | Paintings"; fab();
+    workDialog = null; document.body.prepend(easel); if (here) { const c = here.paints || POTS; wear(c); backdrop(here.dataset.bg, c); } document.title = "Gallery | Ganesh Doddamani"; fab();
     if (location.hash.startsWith("#work/")) history.replaceState(null, "", location.pathname + location.search);
   });
   fab();
@@ -208,17 +209,18 @@ try { picks = new Set(JSON.parse(localStorage.getItem(KEY)) || []); } catch { /*
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify([...picks])); } catch { /* list lasts for this visit only */ } fab(); };
 const toggle = id => { picks.has(id) ? picks.delete(id) : picks.add(id); save(); };
 
-const fabBtn = el("button", { class: "fab", type: "button", "data-look": true, onclick: () => contact() });
+const fabBtn = el("a", { class: "fab", href: "contact.html", "data-look": true });
 function fab() {
+  if ($("#contact")) return;   // already on the contact page
   fabBtn.textContent = picks.size ? `Contact us (${picks.size})` : "Contact us";
   (workDialog?.open ? workDialog : document.body).append(fabBtn);   // stay reachable above an open painting
 }
 
-function contact() {
+function contact(host) {
   const t0 = Date.now(), say = el("p", { class: "say", role: "status" }), list = el("ul", { class: "picked" });
   const intro = el("p", {}), send = el("button", { class: "btn", type: "submit" }, "Send");
   const fill = () => {
-    intro.textContent = picks.size ? "You're asking about:" : "Tell us what you're looking for. You can also add paintings with “I'm interested” first.";
+    intro.textContent = picks.size ? "You're asking about:" : "Tell us what you're looking for. To ask about a painting, open it in the gallery and press “I'm interested” first.";
     list.replaceChildren(...[...picks].map(id => byId.get(id)).filter(Boolean).map(w => el("li", {},
       el("img", { src: src(w, w.widths[0]), alt: "" }), w.title,
       el("button", { type: "button", "aria-label": `Remove ${w.title}`, onclick: () => { toggle(w.id); fill(); } }, "×"))));
@@ -249,9 +251,8 @@ function contact() {
     field("message", "Message (optional)", "textarea", { rows: 4, maxlength: 2000 }),
     el("div", { class: "trap", "aria-hidden": "true" }, field("website", "Leave this empty", "text", { tabindex: -1, autocomplete: "off" })),
     send, say);
-  open(el("dialog", { class: "sheet", "aria-label": "Contact us", vars: tint("#1238c9") }, close(), el("h2", {}, "Contact us"), intro, list, form));
+  host.replaceChildren(intro, list, form);
 }
-document.querySelectorAll("[data-contact]").forEach(b => b.addEventListener("click", contact));
 
 /* ---------- start ---------- */
 document.querySelectorAll("[data-bg]").forEach(n => rooms.observe(n));
@@ -262,17 +263,27 @@ try {
   cat.works = cat.works.filter(w => !w.hidden && cat.media[w.media]);
   byId = new Map(cat.works.map(w => [w.id, w]));
   picks = new Set([...picks].filter(id => byId.has(id)));   // forget works that were removed
+  const lead = byId.get("petrichor-103") || cat.works.find(w => w.px[0] > w.px[1] * 1.4) || cat.works[0];
+  if ($("#hero-art") && lead) { $("#hero-art").href = `gallery.html#work/${lead.id}`; $("#hero-art").append(img(lead, "(max-width: 820px) 94vw, 60vw", false)); fluidEdge($("#hero-art")); }
+  if ($("#latest")) {
+    $("#latest").append(...cat.works.slice(0, 3).map(hang));   // the app puts new works first
+    $("#doors").append(...cat.series.map(s => [s, cat.works.filter(w => w.series === s.id)]).filter(([, ws]) => ws.length).map(([s, ws]) => {
+      const w = ws.find(w => w.id === "petrichor-3") || ws[0];
+      return el("li", {}, el("a", { class: "hang", href: `gallery.html#room-${s.id}`, onpointerenter: () => wear(w.colors) },
+        el("span", { class: "pic", vars: { "--c": w.colors[0] } }, img(w, "(max-width: 820px) 46vw, 30vw")),
+        el("span", { class: "cap" }, el("span", {}, s.name), el("span", {}, `${ws.length} painting${ws.length > 1 ? "s" : ""}`))));
+    }));
+  }
   if ($("#rooms")) {
-    const lead = byId.get("petrichor-103") || cat.works.find(w => w.px[0] > w.px[1] * 1.4) || cat.works[0];
-    if (lead) { $("#hero-art").href = `#work/${lead.id}`; $("#hero-art").append(img(lead, "(max-width: 820px) 104vw, 74vw", false)); fluidEdge($("#hero-art")); }
     $("#gallery").append(drips(NIGHT, seeded("bar"), { base: 2, min: 2, max: 40 }));
     chips(); draw();
     $("#q").addEventListener("input", e => { query = e.target.value; draw(); });
-    addEventListener("hashchange", route); route();
-  }
+    const go = () => { route(); if (location.hash.startsWith("#room-")) document.getElementById(location.hash.slice(1))?.scrollIntoView({ behavior: "instant" }); };
+    addEventListener("hashchange", go); go();
+  } else if (location.hash.startsWith("#work/")) location.replace("gallery.html" + location.hash);   // links made before the gallery had its own page
+  if ($("#contact")) contact($("#contact"));
 } catch (e) {
   console.error(e);
-  $("#rooms")?.replaceChildren(el("p", { class: "loading", role: "alert" }, "The paintings couldn't load. Please refresh the page."));
+  ($("#rooms") || $("#contact"))?.replaceChildren(el("p", { class: "loading", role: "alert" }, "The paintings couldn't load. Please refresh the page."));
 }
 fab();
-if (location.hash === "#contact") contact();

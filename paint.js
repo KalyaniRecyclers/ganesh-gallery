@@ -90,7 +90,7 @@ export function weave() {
   const n = 6, k = 16, c = document.createElement("canvas"); c.width = c.height = n * k;
   const g = c.getContext("2d"), rnd = seeded("linen");
   for (let y = 0; y < k; y++) for (let x = 0; x < k; x++) {
-    const over = (x + y) % 2, v = .03 + rnd() * .045;
+    const over = (x + y) % 2, v = .02 + rnd() * .03;
     g.fillStyle = over ? `rgba(255,255,255,${v})` : `rgba(0,0,0,${v})`; g.fillRect(x * n, y * n, n, n);
     g.fillStyle = `rgba(0,0,0,${v * 1.5})`; over ? g.fillRect(x * n, y * n + n - 1, n, 1) : g.fillRect(x * n + n - 1, y * n, 1, n);
   }
