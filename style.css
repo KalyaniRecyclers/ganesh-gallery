@@ -14,11 +14,11 @@ button { cursor: pointer; }
 .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .skip { position: absolute; left: 1rem; top: -5rem; z-index: 9; background: #ffc928; color: var(--night); padding: .6rem 1rem; }
 .skip:focus { top: 1rem; }
-h1, h2 { font-family: Shrikhand, Georgia, serif; font-weight: 400; line-height: 1.04; letter-spacing: .015em; text-wrap: balance; }
+h1, h2 { font-family: Shrikhand, Georgia, serif; font-weight: 400; line-height: 1.08; letter-spacing: .06em; font-kerning: none; /* its kerning runs "dd" together */ text-wrap: balance; }
 /* Words sit on paper, not on the moving paint */
 .paper { --bg: #fffdf8; --ink: #120c1c; background: var(--bg); color: var(--ink); padding: clamp(1.4rem, 3vw, 2.6rem); border-radius: 2rem 2.7rem 1.9rem 3rem / 2.5rem 1.9rem 2.9rem 2.1rem; }
 .paper.wide { max-width: 58rem; position: relative; z-index: 1; }
-.paper h2 { font: 800 clamp(1.7rem, 3.4vw, 2.7rem)/1.15 Anek, sans-serif; letter-spacing: -.01em; margin-bottom: .7rem; }
+.paper h2 { font: 800 clamp(1.7rem, 3.4vw, 2.7rem)/1.15 Anek, sans-serif; letter-spacing: 0; font-kerning: auto; margin-bottom: .7rem; }
 .paper p { max-width: 42rem; } .paper p + p { margin-top: 1.1rem; }
 .lead { font-size: clamp(1.3rem, 1.9vw, 1.65rem); line-height: 1.4; font-weight: 600; }
 .easel { position: fixed; inset: 0; z-index: -1; pointer-events: none; }
@@ -155,7 +155,7 @@ footer { padding: 3rem var(--pad) 6rem; display: flex; flex-wrap: wrap; justify-
 @media (max-width: 820px) {
   body { font-size: 1.125rem; }
   .topnav { justify-content: space-between; gap: .4rem; font-size: 1.1rem; }
-  .hero h1 { font-size: 14vw; margin-top: 9rem; }
+  .hero h1 { font-size: 12.4vw; margin-top: 9rem; }
   .opening { grid-template-columns: 1fr; }
   .opening .hero-art { order: -1; }
   .doors { grid-template-columns: 1fr 1fr; gap: .8rem; }
