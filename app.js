@@ -1,7 +1,7 @@
 import { blob, drips, fluidEdge, isStill, paintedCanvas, seeded, setStill, splash, weave } from "./paint.js";
 
 // The Google Apps Script web app address (see gas/Code.gs). Enquiries need this.
-const ENQUIRY_URL = "";
+const ENQUIRY_URL = "https://script.google.com/macros/s/AKfycbziBD2M_UZulQQpFG0C4A58gZlSjcI8hJTFaGUBZ1LmyNQeA_2qYPn1rzWXfjYYGqkx/exec";
 const FIRST = 24; // paintings shown per room before "Show all"
 const FRAMES = [["black", "Black", "#1b1b1d"], ["wood", "Natural wood", "#a5713f"], ["gold", "Gold", "#d6a63c"]];
 
